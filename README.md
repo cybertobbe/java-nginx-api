@@ -1,0 +1,1 @@
+A containerized microservice application built with Java Spring Boot and Nginx, deployed on AWS Fargate. This project demonstrates modern containerization practices and microservice architecture for a university course examination.
